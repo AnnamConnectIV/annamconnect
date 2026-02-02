@@ -1,0 +1,25 @@
+/* AnnamConnect Custom Color Palette */
+:root {
+  /* Deep blue-teal: primary headers, navbar, footer */
+  --annam-primary: #335765;
+  
+  /* Muted teal: secondary elements, cards, icons */
+  --annam-secondary: #74A8A4;
+  
+  /* Light pastel blue: background sections */
+  --annam-bg-light: #B6D9E0;
+  
+  /* Soft off-white green: form backgrounds, containers */
+  --annam-bg-soft: #DBE2DC;
+  
+  /* Warm brown: primary CTA buttons, highlights */
+  --annam-cta: #7F543D;
+}
+
+@theme inline {
+  --color-annam-primary: var(--annam-primary);
+  --color-annam-secondary: var(--annam-secondary);
+  --color-annam-bg-light: var(--annam-bg-light);
+  --color-annam-bg-soft: var(--annam-bg-soft);
+  --color-annam-cta: var(--annam-cta);
+}
